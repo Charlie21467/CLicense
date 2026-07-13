@@ -1,5 +1,5 @@
 CLicense v1.0
-Copyright (c) [YEAR] [AUTHOR]
+Copyright (c) 2026 Charlie214
 
 This license governs the use, modification, redistribution, and publication
 of this software and any accompanying source code, assets, or files unless

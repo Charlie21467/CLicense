@@ -1,0 +1,163 @@
+CLicense v1.0
+Copyright (c) [YEAR] [AUTHOR]
+
+This license governs the use, modification, redistribution, and publication
+of this software and any accompanying source code, assets, or files unless
+otherwise stated.
+
+By using, modifying, redistributing, or publishing this software, you agree
+to all terms of this license.
+
+==================================================================
+1. DEFINITIONS
+==================================================================
+
+"Original Project"
+    The software released by the original copyright holder.
+
+"Original Author"
+    The copyright holder(s) of the Original Project.
+
+"Fork"
+    A modified version of the Original Project.
+
+"Port"
+    A version of the Original Project adapted to another Minecraft version,
+    mod loader, or platform.
+
+"Modified Version"
+    Any redistributed version that differs from the Original Project.
+
+"Platforms"
+    Public software distribution platforms including, but not limited to,
+    Modrinth, CurseForge, GitHub, and similar services.
+
+==================================================================
+2. COPYRIGHT
+==================================================================
+
+The Original Author retains full ownership and copyright of the Original
+Project unless explicitly stated otherwise.
+
+Nothing in this license transfers ownership of the Original Project.
+
+This license grants limited permissions only.
+
+==================================================================
+3. PERMITTED USE
+==================================================================
+
+You may:
+
+- Download and use the Original Project.
+- Modify the Original Project.
+- Redistribute Modified Versions that comply with every condition of this
+  license.
+- Create Ports of the Original Project that comply with every condition of
+  this license.
+
+==================================================================
+4. REDISTRIBUTION REQUIREMENTS
+==================================================================
+
+Redistribution of any Modified Version or Port is permitted only if ALL of the
+following conditions are satisfied.
+
+4.1 Significant Modification
+
+A Modified Version must satisfy at least ONE of the following:
+
+- At least 20% of the source files have been modified; OR
+- At least one major gameplay system has been added or replaced; OR
+- At least 500 lines of new source code have been added.
+
+Changing metadata, version numbers, package names, build scripts, textures,
+or minor bug fixes alone does not satisfy this requirement.
+
+4.2 Attribution
+
+The Original Author must be credited prominently in the public project
+description.
+
+The credit must clearly identify the Original Project as the basis of the
+Modified Version.
+
+4.3 Open Source Consistency
+
+If the Original Project's source code is publicly available under an
+open-source license, any Fork or Port must also publish its complete source
+code under an open-source license.
+
+If the Original Project is not open source, this requirement does not apply.
+
+4.4 Platform Availability
+
+If the Original Project is published on a platform at the time a Fork or Port
+is published, the Fork or Port must also be published on that same platform.
+
+Example:
+
+If the Original Project is available on Modrinth, any Fork or Port must also
+be published on Modrinth.
+
+Publishing on additional platforms is permitted.
+
+==================================================================
+5. IDEAS AND CONTRIBUTIONS
+==================================================================
+
+Any ideas, suggestions, feature requests, code contributions, pull requests,
+or other creative contributions voluntarily submitted regarding the Original
+Project grant the Original Author a perpetual, worldwide, irrevocable,
+royalty-free license to use, modify, distribute, sublicense, and incorporate
+those contributions into the Original Project or any future project.
+
+Contributors retain ownership of their own contributions.
+
+==================================================================
+6. RESTRICTIONS
+==================================================================
+
+You may NOT:
+
+- Redistribute an unmodified copy of the Original Project.
+- Remove required attribution.
+- Claim authorship of the Original Project.
+- Represent your project as the official version.
+
+==================================================================
+7. TERMINATION
+==================================================================
+
+Any violation of this license immediately terminates all permissions granted
+under it.
+
+After termination, continued use or redistribution of the Original Project,
+or derivative works based upon it, constitutes copyright infringement to the
+extent permitted by applicable law.
+
+The Original Author reserves all rights to enforce their copyright and pursue
+available legal or platform-specific remedies against violations of this
+license.
+
+==================================================================
+8. WARRANTY
+==================================================================
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE ORIGINAL AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM THE SOFTWARE.
+
+==================================================================
+9. ACCEPTANCE
+==================================================================
+
+By downloading, modifying, redistributing, or publishing this software, you
+agree to be bound by this license.
+
+==================================================================
+END OF LICENSE
+==================================================================
